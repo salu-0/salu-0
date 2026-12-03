@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Software Engineer with hands-on experience in building web applications using React, PHP, HTML, and CSS. Skilled in developing responsive user interfaces and integrating backend systems with MongoDB, MySQL, and Supabase. Focused on writing clean, maintainable code and continuously improving technical skills.<br> 
+🔭 Software Engineer with hands-on experience in building web applications using React, ASP.NET, C#, PHP, HTML, and CSS. Skilled in developing responsive user interfaces and integrating backend systems with MongoDB, SQL Server, MySQL, and Supabase. Focused on writing clean, maintainable code and continuously improving technical skills.<br> 
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/salu-manoj-04aa26224 ) 
