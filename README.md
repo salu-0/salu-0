@@ -34,21 +34,33 @@
 ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
 
 
+
 # 📊 GitHub Stats:
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=salu-0&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=salu-0&show_icons=true&theme=ocean_dark&hide_border=true&include_all_commits=true&count_private=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=salu-0&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=salu-0&theme=ocean_dark&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=salu-0&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=salu-0&theme=ocean_dark&hide_border=true&layout=compact&langs_count=8)
+
+---
+
+## 📈 Contribution Graph
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=salu-0&theme=react-dark&hide_border=true)
 
 ---
 
-## 🏆 GitHub Trophies
+### ✍️ Random Dev Quote
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=salu-0&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
+![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 ---
+
+### 🔝 Top Contributed Repo
+
+![Top Contributed Repo](https://github-contributor-stats.vercel.app/api?username=salu-0&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
 
 ### ✍️ Random Dev Quote
 
