@@ -46,16 +46,16 @@
 ---
 
 
-
 ## 📈 Contribution Graph
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=salu-0&theme=react-dark&hide_border=true)
+![Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=salu-0&theme=react-dark&hide_border=true)
 
 ---
 
 ### 🔝 Top Contributed Repo
 
-![Top Contributed Repo](https://github-contributor-stats.vercel.app/api?username=salu-0&limit=5&theme=dark&combine_all_yearly_contributions=true)
+[View My GitHub Repositories](https://github.com/salu-0?tab=repositories)
+
 
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
