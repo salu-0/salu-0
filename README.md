@@ -45,15 +45,10 @@
 
 ---
 
+
 ## 📈 Contribution Graph
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=salu-0&theme=react-dark&hide_border=true)
-
----
-
-### ✍️ Random Dev Quote
-
-![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=salu-0&theme=react-dark&hide_border=true)](https://github.com/salu-0)
 
 ---
 
@@ -62,19 +57,6 @@
 ![Top Contributed Repo](https://github-contributor-stats.vercel.app/api?username=salu-0&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 
-### ✍️ Random Dev Quote
-
-![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
-
----
-
-### 🔝 Top Contributed Repo
-
-![Top Contributed Repo](https://github-contributor-stats.vercel.app/api?username=salu-0&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=salu-0&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
